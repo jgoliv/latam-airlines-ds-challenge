@@ -1,0 +1,33 @@
+[project]
+name = "latam-airlines-ds-challenge"
+version = "0.1.0"
+description = "LATAM Airlines data science challenge: predicting flight delays at Santiago de Chile airport (SCL)."
+authors = [
+    {name = "João Gabriel Oliveira"}
+]
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "pandas (>=2.2,<4.0)",
+    "numpy (<2.3)",
+    "matplotlib (>=3.9,<4.0)",
+    "seaborn (>=0.13.2,<0.14.0)",
+    "scikit-learn (>=1.6,<2.0)",
+    "xgboost (<3.0)",
+    "catboost (>=1.2,<2.0)",
+    "shap (<0.52)",
+]
+
+[tool.poetry]
+package-mode = false
+
+[dependency-groups]
+dev = [
+    "jupyterlab (>=4.3,<5.0)",
+    "ipykernel (>=6.29,<8.0)",
+    "notebook (>=7.7.0,<8.0.0)",
+]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
