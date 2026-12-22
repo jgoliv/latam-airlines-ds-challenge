@@ -47,6 +47,8 @@ results:
 - at threshold 0.508, it catches 22% of delays, and half of its alerts are real delays
 - month and airline are the main drivers of delay
 
+![precision-recall curves on the test set](images/pr_curve.png)
+
 ## setup
 python 3.11 + poetry
 ```
